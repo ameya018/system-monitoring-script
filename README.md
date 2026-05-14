@@ -34,15 +34,6 @@ It generates alerts when predefined thresholds are exceeded and logs alert messa
 * Git & GitHub
 
 
-- Project Structure
-
-system-monitoring-script/
-│
-├── system_monitor.sh
-├── alert.log
-└── README.md
-
-
 - How to Run the Script
 
 # Step 1: Give Execute Permission
